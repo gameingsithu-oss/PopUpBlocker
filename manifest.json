@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PopUp - Smart Blocker",
+  "version": "2.0",
+  "description": "Blocks annoying pop-ups, cookie banners, and website notifications automatically.",
+  "permissions": ["storage", "contentSettings"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

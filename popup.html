@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 240px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      padding: 15px;
+      background-color: #f8f9fa;
+      margin: 0;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    h3 {
+      margin: 0;
+      color: #0f172a;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    h3 span {
+      color: #0284c7;
+    }
+    .toggle-btn {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      color: white;
+      transition: 0.2s;
+    }
+    .on { background-color: #0284c7; }
+    .off { background-color: #dc3545; }
+    .stats {
+      margin-top: 15px;
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .count {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0284c7;
+    }
+    .label {
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <!-- ඔයාගේ නිල් පාට PopUp Logo එක -->
+    <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://w3.org">
+      <rect x="15" y="15" width="55" height="55" rx="14" fill="#1d4ed8"/>
+      <path d="M15 55 L15 82 C15 86 20 88 23 85 L42 70 Z" fill="#1d4ed8"/>
+      <rect x="30" y="25" width="55" height="45" rx="14" fill="#0ea5e9" fill-opacity="0.85"/>
+      <rect x="32" y="32" width="36" height="26" rx="6" fill="white"/>
+    </svg>
+    <h3>Pop<span>Up</span></h3>
+  </div>
+  
+  <button id="toggleBtn" class="toggle-btn on">ON (Active)</button>
+  
+  <div class="stats">
+    <div id="countDisplay" class="count">0</div>
+    <div class="label">Pop-ups Blocked</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
